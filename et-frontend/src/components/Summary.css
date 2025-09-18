@@ -1,0 +1,14 @@
+.summary {
+  background: #fff;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  box-sizing: content-box;
+}
+
+.summary h3 {
+  margin-bottom: 15px;
+  color: #34495e;
+}
